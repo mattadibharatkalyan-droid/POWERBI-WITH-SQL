@@ -1,0 +1,6 @@
+*.pbix
+*.pbit
+*.bak
+*.tmp
+.DS_Store
+Thumbs.db

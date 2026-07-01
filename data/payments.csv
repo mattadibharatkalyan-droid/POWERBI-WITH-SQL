@@ -1,0 +1,7 @@
+PaymentID,InvoiceID,PaymentDate,PaymentAmount,PaymentMethod,BankReference
+1001,101,2026-01-30,84960.00,Bank Transfer,BNK-AR-001
+1002,102,2026-02-18,30000.00,Bank Transfer,BNK-AR-002
+1003,105,2026-05-02,55000.00,Cheque,CHQ-AR-005
+2001,201,2026-02-05,21830.00,Bank Transfer,BNK-AP-001
+2002,203,2026-04-10,40000.00,Bank Transfer,BNK-AP-003
+
